@@ -1,15 +1,12 @@
-<!-- SDIT Tools · The Gallery -->
-
 # The Gallery
 
-**Art & Music for Apple TV** — a tool from the [San Diego Institute of Technology](https://sandiegotech.org).
+**Art & Music for Apple TV**
 
 A tvOS app that turns your TV into an art gallery: one spotlit, framed artwork at a
 time, paired with music from (or near) the moment it was made, with a museum-style
 placard you can select to read the full story.
 
-> Part of [**SDIT Tools**](https://sandiegotech.org/tools/) — free, open-source software
-> built for focus, privacy, and performance in the age of AI.
+> A personal project by [Brandon Nelson](https://github.com/localastronaut).
 > **Free · Open Source · MIT Licensed · No accounts, no feed, no algorithm.**
 
 Platforms: **Apple TV (tvOS)**
@@ -150,3 +147,9 @@ public. The fetch scripts that built this content set are in `tools/`.
 - More rooms: photography (Stieglitz/Atget are public domain), Japanese graphic
   design, Bauhaus posters, NASA photography
 - Screensaver-style auto-start after idle
+
+---
+
+© 2026 Brandon Nelson · Released under the [MIT License](LICENSE).
+
+The artworks and recordings bundled as content are credited in [Content sources](#content-sources) and keep their own terms.
