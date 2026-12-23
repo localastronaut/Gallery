@@ -13,7 +13,7 @@ Platforms: **Apple TV (tvOS)**
 
 <img src="docs/gallery-home.png" width="700" alt="The Gallery home screen on Apple TV — four exhibitions: The Mix, The Grand Tour, Art of the Street, The Floating World">
 
-## Status — in testing
+## Status
 
 The Gallery is **currently in testing and not yet on the App Store**. The app builds
 and runs today, and TestFlight builds go out to early testers as we polish it toward
@@ -26,7 +26,7 @@ contribution at this stage. You can also build it from source — see below.
 > repository for copyright reasons and will be replaced with an openly licensed
 > recording before release. The app builds and runs without it.
 
-## Running it
+## Run it
 
 ```sh
 brew install xcodegen        # once, if you don't have it
@@ -35,6 +35,14 @@ open Gallery.xcodeproj       # build & run on an Apple TV simulator or device
 ```
 
 The project file is generated — edit `project.yml`, not the `.xcodeproj`.
+
+## Use it as a base
+
+MIT licensed, so you can build your own app on top of it.
+
+1. Fork this repo, or download it as a ZIP from the green Code button.
+2. Rename the app and change the bundle ID (`com.sdit.gallery`) to your own.
+3. Open the folder with an AI coding tool and tell it what you want to change.
 
 ## Using it
 
@@ -148,8 +156,8 @@ public. The fetch scripts that built this content set are in `tools/`.
   design, Bauhaus posters, NASA photography
 - Screensaver-style auto-start after idle
 
----
+## License
 
-© 2026 Brandon Nelson · Released under the [MIT License](LICENSE).
+[MIT](LICENSE). © 2026 Brandon Nelson.
 
 The artworks and recordings bundled as content are credited in [Content sources](#content-sources) and keep their own terms.
